@@ -26,7 +26,6 @@ plugins=(
   copypath          # copypath [file]: copy the absolute path
   copyfile          # copyfile <file>: copy a file's contents
   copybuffer        # Ctrl+O: copy the command line being typed
-  dirhistory        # Alt+Left/Right: back/forward through dirs, Alt+Up: parent
   jsontools         # pp_json, is_json, urlencode_json...
   web-search        # google <query>, ddg <query>...
   colored-man-pages

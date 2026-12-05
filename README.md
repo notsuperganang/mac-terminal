@@ -35,6 +35,5 @@ Everything in zsh works there too (prompt, plugins, aliases, fastfetch). kitty-o
 the cursor trail, background blur and the color theme. To get close:
 
 1. Settings > Profiles > Text > Font: **JetBrainsMono Nerd Font**, 14 pt.
-2. Settings > Profiles > Keyboard: tick **Use Option as Meta key** (needed for Alt+Left/Right in `dirhistory`).
-3. Settings > Profiles > Window > Background: color `#1B1A1B`, opacity about 85%, blur on.
-4. Text color `#CCDBD5`, cursor `#CCDBD5`. The 16 ANSI colors are in `kitty/current-theme.conf`.
+2. Settings > Profiles > Window > Background: color `#1B1A1B`, opacity about 85%, blur on.
+3. Text color `#CCDBD5`, cursor `#CCDBD5`. The 16 ANSI colors are in `kitty/current-theme.conf`.
